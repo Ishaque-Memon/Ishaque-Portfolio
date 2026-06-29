@@ -1,0 +1,19 @@
+{
+  "greeting": "Hello!",
+  "name": "Muhammad Ishaque",
+  "title": "Full Stack Software Engineer",
+  "tagline": "I design digital experiences that are intuitive, beautiful, and impactful.",
+  "testimonial": {
+    "quote": "Jenny's Exceptional product design goes beyond aesthetics. Highly Recommended.",
+    "stars": 5
+  },
+  "stats": {
+    "years": 2,
+    "yearsLabel": "Experience"
+  },
+  "cta": {
+    "primary": { "label": "Portfolio", "href": "#projects" },
+    "secondary": { "label": "Hire me", "href": "#contact" }
+  },
+  "heroImage": "../assets/Images/IMG_0385.jpg"
+}

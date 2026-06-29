@@ -1,0 +1,8 @@
+[
+  { "id": 1, "label": "Home",    "href": "#home" },
+  { "id": 2, "label": "About",   "href": "#about" },
+  { "id": 3, "label": "Service", "href": "#services" },
+  { "id": 4, "label": "Resume",  "href": "#resume" },
+  { "id": 5, "label": "Project", "href": "#projects" },
+  { "id": 6, "label": "Contact", "href": "#contact" }
+]
